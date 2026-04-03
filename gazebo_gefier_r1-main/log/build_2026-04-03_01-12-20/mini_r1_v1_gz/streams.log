@@ -1,0 +1,22 @@
+[0.008s] Invoking command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/harsh/Documents/gazebo_gefier_r1-main/mini_r1_v1_gz -DCMAKE_INSTALL_PREFIX=/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz
+[0.017s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.139s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[0.139s]   By not providing "Findros_gz_sim.cmake" in CMAKE_MODULE_PATH this project
+[0.139s]   has asked CMake to find a package configuration file provided by
+[0.139s]   "ros_gz_sim", but CMake did not find one.
+[0.139s] 
+[0.139s]   Could not find a package configuration file provided by "ros_gz_sim" with
+[0.139s]   any of the following names:
+[0.139s] 
+[0.139s]     ros_gz_simConfig.cmake
+[0.139s]     ros_gz_sim-config.cmake
+[0.140s] 
+[0.140s]   Add the installation prefix of "ros_gz_sim" to CMAKE_PREFIX_PATH or set
+[0.140s]   "ros_gz_sim_DIR" to a directory containing one of the above files.  If
+[0.140s]   "ros_gz_sim" provides a separate development package or SDK, be sure it has
+[0.140s]   been installed.
+[0.140s] 
+[0.140s] [0m
+[0.140s] -- Configuring incomplete, errors occurred!
+[0.140s] See also "/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz/CMakeFiles/CMakeOutput.log".
+[0.142s] Invoked command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/harsh/Documents/gazebo_gefier_r1-main/mini_r1_v1_gz -DCMAKE_INSTALL_PREFIX=/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz

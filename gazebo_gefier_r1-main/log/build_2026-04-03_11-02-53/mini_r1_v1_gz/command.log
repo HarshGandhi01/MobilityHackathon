@@ -1,0 +1,1 @@
+Invoking command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/build/mini_r1_v1_gz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/build/mini_r1_v1_gz -- -j28 -l28

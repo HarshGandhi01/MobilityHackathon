@@ -1,0 +1,1 @@
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description/ament_cmake_environment_hooks/local_setup.zsh

@@ -1,0 +1,4 @@
+Invoking command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz -- -j16 -l16
+Invoked command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz -- -j16 -l16
+Invoking command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz
+Invoked command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz

@@ -1,0 +1,9 @@
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/uninstall.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/mini_r1_v1_gz_uninstall.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/test.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/edit_cache.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/rebuild_cache.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/list_install_components.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/install.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/install/local.dir
+/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz/CMakeFiles/install/strip.dir

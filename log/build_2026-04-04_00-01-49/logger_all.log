@@ -1,0 +1,177 @@
+[0.059s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--packages-select', 'mini_r1_v1_gz']
+[0.059s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=28, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['mini_r1_v1_gz'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x743524c67250>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x743524c66bc0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x743524c66bc0>>, mixin_verb=('build',))
+[0.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.142s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/harry/Documents/gazebo_gefier_r1-main_updated'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'ros'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extensions ['cmake', 'python']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'cmake'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'python'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extensions ['python_setup_py']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main) by extension 'python_setup_py'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/build) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/build) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/build) ignored
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/install) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/install) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/install) ignored
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/log) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/log) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/log) ignored
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_description) by extension 'ros'
+[0.152s] DEBUG:colcon.colcon_core.package_identification:Package 'gazebo_gefier_r1-main/mini_r1_v1_description' with type 'ros.ament_cmake' and name 'mini_r1_v1_description'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extension 'ignore_ament_install'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extension 'colcon_meta'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extensions ['ros']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(gazebo_gefier_r1-main/mini_r1_v1_gz) by extension 'ros'
+[0.153s] DEBUG:colcon.colcon_core.package_identification:Package 'gazebo_gefier_r1-main/mini_r1_v1_gz' with type 'ros.ament_cmake' and name 'mini_r1_v1_gz'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'ros'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extensions ['cmake', 'python']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'cmake'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'python'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extensions ['python_setup_py']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(my_scripts) by extension 'python_setup_py'
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.170s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mini_r1_v1_description' in 'gazebo_gefier_r1-main/mini_r1_v1_description'
+[0.170s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.170s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.171s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 2 installed packages in /home/harry/Documents/gazebo_gefier_r1-main_updated/install
+[0.171s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/harry/turtlebot3_ws/install
+[0.171s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 1 installed packages in /home/harry/Documents/ugv_nav_challenge_gazebo/install
+[0.172s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 469 installed packages in /opt/ros/humble
+[0.174s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'cmake_target' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'cmake_clean_cache' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'cmake_clean_first' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'cmake_force_configure' from command line to 'False'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'ament_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'catkin_cmake_args' from command line to 'None'
+[0.200s] Level 5:colcon.colcon_core.verb:set package 'mini_r1_v1_gz' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.200s] DEBUG:colcon.colcon_core.verb:Building package 'mini_r1_v1_gz' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz', 'merge_install': False, 'path': '/home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/mini_r1_v1_gz', 'symlink_install': False, 'test_result_base': None}
+[0.201s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.201s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.201s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/mini_r1_v1_gz' with build type 'ament_cmake'
+[0.201s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/mini_r1_v1_gz'
+[0.202s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.203s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.203s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.209s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/mini_r1_v1_gz -DCMAKE_INSTALL_PREFIX=/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz
+[0.427s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/mini_r1_v1_gz -DCMAKE_INSTALL_PREFIX=/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz
+[0.428s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz -- -j28 -l28
+[0.457s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz -- -j28 -l28
+[0.463s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz
+[0.477s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mini_r1_v1_gz)
+[0.478s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_gz
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz' for CMake module files
+[0.479s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz' for CMake config files
+[0.479s] Level 1:colcon.colcon_core.shell:create_environment_hook('mini_r1_v1_gz', 'cmake_prefix_path')
+[0.479s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/hook/cmake_prefix_path.ps1'
+[0.480s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/hook/cmake_prefix_path.dsv'
+[0.480s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/hook/cmake_prefix_path.sh'
+[0.481s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/bin'
+[0.481s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/lib/pkgconfig/mini_r1_v1_gz.pc'
+[0.481s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/lib/python3.10/site-packages'
+[0.481s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/bin'
+[0.481s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.ps1'
+[0.482s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.dsv'
+[0.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.sh'
+[0.482s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.bash'
+[0.483s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.zsh'
+[0.483s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/colcon-core/packages/mini_r1_v1_gz)
+[0.484s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mini_r1_v1_gz)
+[0.484s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz' for CMake module files
+[0.484s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz' for CMake config files
+[0.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('mini_r1_v1_gz', 'cmake_prefix_path')
+[0.484s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/hook/cmake_prefix_path.ps1'
+[0.484s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/hook/cmake_prefix_path.dsv'
+[0.485s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/hook/cmake_prefix_path.sh'
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/bin'
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/lib/pkgconfig/mini_r1_v1_gz.pc'
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/lib/python3.10/site-packages'
+[0.485s] Level 1:colcon.colcon_core.environment:checking '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/bin'
+[0.485s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.ps1'
+[0.486s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.dsv'
+[0.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.sh'
+[0.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.bash'
+[0.486s] INFO:colcon.colcon_core.shell:Creating package script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.zsh'
+[0.487s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_gz/share/colcon-core/packages/mini_r1_v1_gz)
+[0.487s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.487s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.487s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.487s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.490s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.490s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.490s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.497s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.498s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/local_setup.ps1'
+[0.498s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/_local_setup_util_ps1.py'
+[0.499s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/setup.ps1'
+[0.500s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/local_setup.sh'
+[0.500s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/_local_setup_util_sh.py'
+[0.500s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/setup.sh'
+[0.501s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/local_setup.bash'
+[0.501s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/setup.bash'
+[0.502s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/local_setup.zsh'
+[0.502s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/harry/Documents/gazebo_gefier_r1-main_updated/install/setup.zsh'

@@ -1,0 +1,17 @@
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/launch/sim.launch.py
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/config/ros_gz_bridge.yaml
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/ament_index/resource_index/package_run_dependencies/mini_r1_v1_gz
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/ament_index/resource_index/parent_prefix_path/mini_r1_v1_gz
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/environment/ament_prefix_path.sh
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/environment/ament_prefix_path.dsv
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/environment/path.sh
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/environment/path.dsv
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/local_setup.bash
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/local_setup.sh
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/local_setup.zsh
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/local_setup.dsv
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.dsv
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/ament_index/resource_index/packages/mini_r1_v1_gz
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/cmake/mini_r1_v1_gzConfig.cmake
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/cmake/mini_r1_v1_gzConfig-version.cmake
+/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz/share/mini_r1_v1_gz/package.xml

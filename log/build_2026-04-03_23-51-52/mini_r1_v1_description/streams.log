@@ -1,0 +1,94 @@
+[0.011s] Invoking command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/mini_r1_v1_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description
+[0.040s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.125s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.143s] -- Found ros_gz_bridge: 0.244.20 (/opt/ros/humble/share/ros_gz_bridge/cmake)
+[0.172s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.174s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.179s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.187s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.196s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.220s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.222s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.236s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.312s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[0.372s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[0.593s] -- Found ros_gz_sim: 0.244.20 (/opt/ros/humble/share/ros_gz_sim/cmake)
+[0.595s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.633s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.634s] -- Added test 'lint_cmake' to check CMake code style
+[0.635s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.635s] -- Added test 'xmllint' to check XML markup files
+[0.636s] -- Configuring done
+[0.642s] -- Generating done
+[0.643s] -- Build files have been written to: /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description
+[0.649s] Invoked command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/harry/Documents/gazebo_gefier_r1-main_updated/gazebo_gefier_r1-main/mini_r1_v1_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description
+[0.650s] Invoking command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description -- -j28 -l28
+[0.677s] Invoked command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description -- -j28 -l28
+[0.679s] Invoking command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description
+[0.685s] -- Install configuration: ""
+[0.685s] -- Execute custom install script
+[0.685s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/launch/rsp.launch.py
+[0.692s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/gazebo_control.xacro
+[0.697s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/lidar.xacro
+[0.704s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/mini_r1.urdf.xacro
+[0.709s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/mini_r1_v1.urdf
+[0.714s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/robot_core.xacro
+[0.720s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/sensors.xacro
+[0.726s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/CAM.STL
+[0.731s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/IMU.STL
+[0.738s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/LIDAR.STL
+[0.743s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LF.STL
+[0.748s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LR.STL
+[0.753s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RF.STL
+[0.760s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RR.STL
+[0.764s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/base_link.STL
+[0.769s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/Arrow (red) (1).zip
+[0.774s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/ID_1.png
+[0.780s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/ID_2.png
+[0.786s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/ID_3.png
+[0.792s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/ID_4.png
+[0.798s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/down.png
+[0.804s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/empty.sdf
+[0.809s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/left.png
+[0.815s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/red_arrow/model.config
+[0.820s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/red_arrow/model.sdf
+[0.826s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/red_arrow/thumbnails/down.png
+[0.833s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/red_arrow/thumbnails/left.png
+[0.838s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/red_arrow/thumbnails/right.png
+[0.844s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/red_arrow/thumbnails/up.png
+[0.850s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/right.png
+[0.856s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/up.png
+[0.862s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/warehouse.sdf
+[0.868s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/worlds/warehouse_aruco.sdf
+[0.874s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/config/joint_names_MINI_R1_v1.yaml
+[0.881s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/launch/rsp.launch.py
+[0.881s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/CAM.STL
+[0.881s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/IMU.STL
+[0.881s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/LIDAR.STL
+[0.881s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LF.STL
+[0.882s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LR.STL
+[0.882s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RF.STL
+[0.882s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RR.STL
+[0.882s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/base_link.STL
+[0.882s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/gazebo_control.xacro
+[0.882s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/lidar.xacro
+[0.883s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/mini_r1.urdf.xacro
+[0.883s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/mini_r1_v1.urdf
+[0.883s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/robot_core.xacro
+[0.883s] -- Up-to-date symlink: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/urdf/sensors.xacro
+[0.883s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/ament_index/resource_index/package_run_dependencies/mini_r1_v1_description
+[0.887s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/ament_index/resource_index/parent_prefix_path/mini_r1_v1_description
+[0.894s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/environment/ament_prefix_path.sh
+[0.899s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/environment/ament_prefix_path.dsv
+[0.904s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/environment/path.sh
+[0.909s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/environment/path.dsv
+[0.915s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/local_setup.bash
+[0.920s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/local_setup.sh
+[0.925s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/local_setup.zsh
+[0.930s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/local_setup.dsv
+[0.936s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/package.dsv
+[0.943s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/ament_index/resource_index/packages/mini_r1_v1_description
+[0.948s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/cmake/mini_r1_v1_descriptionConfig.cmake
+[0.954s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/cmake/mini_r1_v1_descriptionConfig-version.cmake
+[0.960s] -- Symlinking: /home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/package.xml
+[0.966s] Invoked command in '/home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/harry/Documents/gazebo_gefier_r1-main_updated/build/mini_r1_v1_description

@@ -1,0 +1,2170 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version='1.9'>
+  <world name='world_demo'>
+    <physics name='1ms' type='ignored'>
+      <max_step_size>0.01</max_step_size>
+      <real_time_factor>1</real_time_factor>
+      <real_time_update_rate>1000</real_time_update_rate>
+    </physics>
+    <plugin name='ignition::gazebo::systems::Physics' filename='libignition-gazebo-physics-system.so'/>
+    <plugin name='ignition::gazebo::systems::UserCommands' filename='libignition-gazebo-user-commands-system.so'/>
+    <plugin name='ignition::gazebo::systems::SceneBroadcaster' filename='libignition-gazebo-scene-broadcaster-system.so'/>
+    <plugin name='ignition::gazebo::systems::Imu' filename='ignition-gazebo-imu-system'/>
+    <plugin name='ignition::gazebo::systems::Sensors' filename='ignition-gazebo-sensors-system'>
+      <render_engine>ogre2</render_engine>
+    </plugin>
+    <scene>
+      <ambient>1 1 1 1</ambient>
+      <background>0.3 0.7 0.9 1</background>
+      <shadows>false</shadows>
+      <grid>true</grid>
+    </scene>
+    <gravity>0 0 -9.8</gravity>
+    <magnetic_field>6e-06 2.3e-05 -4.2e-05</magnetic_field>
+    <atmosphere type='adiabatic'/>
+    <model name='ground_plane'>
+      <static>true</static>
+      <link name='link'>
+        <collision name='collision'>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>1 1</size>
+            </plane>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <pose>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <pose>0 0 0 0 -0 0</pose>
+      <self_collide>false</self_collide>
+    </model>
+    <model name='Depot'>
+      <static>false</static>
+      <link name='main'>
+        <collision name='collision'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <plane>
+              <normal>0 0 1</normal>
+              <size>100 100</size>
+            </plane>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <visual name='ROOF_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>ROOF</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/ROOF_Albedo.png</albedo_map>
+                <normal_map>materials/textures/ROOF_Normal.png</normal_map>
+                <metalness_map>materials/textures/ROOF_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/ROOF_Roughness.png</roughness_map>
+                <emissive_map>materials/textures/ROOF_Emissive.png</emissive_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/ROOF_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='WALLS_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>WALLS</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/WALLS_Albedo.png</albedo_map>
+                <normal_map>materials/textures/WALLS_Normal.png</normal_map>
+                <metalness_map>materials/textures/WALLS_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/WALLS_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/WALLS_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='PILLERS_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>PILLERS</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/PILLERS_Albedo.png</albedo_map>
+                <normal_map>materials/textures/PILLERS_Normal.png</normal_map>
+                <metalness_map>materials/textures/PILLERS_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/PILLERS_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/PILLERS_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='FANS_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>FANS</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/FANS_Albedo.png</albedo_map>
+                <normal_map>materials/textures/FANS_Normal.png</normal_map>
+                <metalness_map>materials/textures/FANS_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/FANS_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/FAN_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='WINDOW_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>WINDOW</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/Window_WINDOW_BaseColor.png</albedo_map>
+                <metalness_map>materials/textures/Window_WINDOW_Metallic.png</metalness_map>
+                <roughness_map>materials/textures/Window_WINDOW_Roughness.png</roughness_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/WINDOW_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='INTERCOM_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>INTERCOM</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/INTERCOM_Albedo.png</albedo_map>
+                <normal_map>materials/textures/INTERCOM_Normal.png</normal_map>
+                <metalness_map>materials/textures/INTERCOM_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/INTERCOM_Roughness.png</roughness_map>
+                <emissive_map>materials/textures/INTERCOM_Emissive.png</emissive_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/INTERCOM_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='FireAlarm_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>FireAlarm</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/FireAlarm_Albedo.png</albedo_map>
+                <normal_map>materials/textures/FireAlarm_Normal.png</normal_map>
+                <metalness_map>materials/textures/FireAlarm_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/FireAlarm_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/FireAlarm_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='FireAlarmPole_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>FireAlarmPole</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/FireAlarmPole_Albedo.png</albedo_map>
+                <normal_map>materials/textures/FireAlarmPole_Normal.png</normal_map>
+                <metalness_map>materials/textures/FireAlarmPole_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/FireAlarmPole_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/FireAlarmPole</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='Pipes_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>Pipes</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/Pipes_Albedo.png</albedo_map>
+                <normal_map>materials/textures/Pipes_Normal.png</normal_map>
+                <metalness_map>materials/textures/Pipes_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/Pipes_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/Pipes_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='STAIRS_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>STAIRS</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/STAIRS_Albedo.png</albedo_map>
+                <normal_map>materials/textures/STAIRS_Normal.png</normal_map>
+                <metalness_map>materials/textures/STAIRS_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/STAIRS_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/STAIRS_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='BOXSET_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>BOXSET</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/BOXSET_Albedo.png</albedo_map>
+                <normal_map>materials/textures/BOXSET_Normal.png</normal_map>
+                <metalness_map>materials/textures/BOXSET_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/BOXSET_Roughness.png</roughness_map>
+                <emissive_map>materials/textures/BOXSET_Emissive.png</emissive_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/BOXSET_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='FLOOR_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>FLOOR</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/FLOOR_Albedo.png</albedo_map>
+                <normal_map>materials/textures/FLOOR_Normal.png</normal_map>
+                <metalness_map>materials/textures/FLOOR_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/FLOOR_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+            <script>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/materials/scripts/</uri>
+              <uri>materials/textures/</uri>
+              <name>UrbanTile/FLOOR_Diffuse</name>
+            </script>
+          </material>
+        </visual>
+        <visual name='FanBack_visual'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>FanBack</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/FanBack_FanBack_BaseColor.png</albedo_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <visual name='crates'>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Crates.dae</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/Crates_Crates_BaseColor.png</albedo_map>
+                <normal_map>materials/textures/Crates_Crates_Normal.png</normal_map>
+                <roughness_map>materials/textures/Crates_Crates_Roughness.png</roughness_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <pose>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <link name='Fan1'>
+        <pose>-5.0154 -0.2952 6.12 0 -0 2.79577</pose>
+        <visual name='visual'>
+          <pose>5.0154 0.2952 -6.12 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>FAN1</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/FANS_Albedo.png</albedo_map>
+                <normal_map>materials/textures/FANS_Normal.png</normal_map>
+                <metalness_map>materials/textures/FANS_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/FANS_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <light name='fan_light' type='point'>
+          <pose>0 0 0 0 -0 0</pose>
+          <cast_shadows>false</cast_shadows>
+          <intensity>1</intensity>
+          <direction>0 0 -1</direction>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.3 0.3 0.3 1</specular>
+          <attenuation>
+            <range>50</range>
+            <linear>0</linear>
+            <constant>0</constant>
+            <quadratic>0</quadratic>
+          </attenuation>
+          <spot>
+            <inner_angle>0</inner_angle>
+            <outer_angle>0</outer_angle>
+            <falloff>0</falloff>
+          </spot>
+        </light>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <link name='Fan2'>
+        <pose>5.0154 -0.2952 6.12 0 0 -0.691639</pose>
+        <visual name='visual'>
+          <pose>5.0154 0.2952 -6.12 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>0.6 0.6 0.6</scale>
+              <uri>file:///home/harry/.ignition/fuel/fuel.ignitionrobotics.org/openrobotics/models/depot/6/meshes/Depot.dae</uri>
+              <submesh>
+                <name>FAN1</name>
+                <center>false</center>
+              </submesh>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <specular>1 1 1 1</specular>
+            <pbr>
+              <metal>
+                <albedo_map>materials/textures/FANS_Albedo.png</albedo_map>
+                <normal_map>materials/textures/FANS_Normal.png</normal_map>
+                <metalness_map>materials/textures/FANS_Metalness.png</metalness_map>
+                <roughness_map>materials/textures/FANS_Roughness.png</roughness_map>
+                <light_map uv_set='1'>materials/textures/DepotLightmap.png</light_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <light name='fan_light' type='point'>
+          <pose>0 0 0 0 -0 0</pose>
+          <cast_shadows>false</cast_shadows>
+          <intensity>1</intensity>
+          <direction>0 0 -1</direction>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0.3 0.3 0.3 1</specular>
+          <attenuation>
+            <range>50</range>
+            <linear>0</linear>
+            <constant>0</constant>
+            <quadratic>0</quadratic>
+          </attenuation>
+          <spot>
+            <inner_angle>0</inner_angle>
+            <outer_angle>0</outer_angle>
+            <falloff>0</falloff>
+          </spot>
+        </light>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name='world_joint' type='fixed'>
+        <parent>world</parent>
+        <child>main</child>
+        <pose>0 0 0 0 -0 0</pose>
+      </joint>
+      <joint name='fan1_joint' type='revolute'>
+        <parent>main</parent>
+        <child>Fan1</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-10000000000000000</lower>
+            <upper>10000000000000000</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+        <pose>0 0 0 0 -0 0</pose>
+      </joint>
+      <joint name='fan2_joint' type='revolute'>
+        <parent>main</parent>
+        <child>Fan2</child>
+        <axis>
+          <xyz>0 0 1</xyz>
+          <limit>
+            <lower>-10000000000000000</lower>
+            <upper>10000000000000000</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+        <pose>0 0 0 0 -0 0</pose>
+      </joint>
+      <plugin name='ignition::gazebo::systems::JointController' filename='ignition-gazebo-joint-controller-system'>
+        <joint_name>fan1_joint</joint_name>
+        <initial_velocity>1.0</initial_velocity>
+      </plugin>
+      <plugin name='ignition::gazebo::systems::JointController' filename='ignition-gazebo-joint-controller-system'>
+        <joint_name>fan2_joint</joint_name>
+        <initial_velocity>2.0</initial_velocity>
+      </plugin>
+      <pose>7.19009 1.09982 0 0 -0 0</pose>
+      <self_collide>false</self_collide>
+    </model>
+    <model name='depot_collision'>
+      <static>true</static>
+      <pose>7.19009 1.09982 0 0 -0 0</pose>
+      <link name='collision_link'>
+        <pose>0 0 0 0 -0 0</pose>
+        <collision name='wall1'>
+          <pose>0 -7.6129 4.5 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>30.167 0.08 9</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='wall2'>
+          <pose>0 7.2875 4.5 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>30.167 0.08 9</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='wall3'>
+          <pose>-15 0 4.5 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.08 15.36 9</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='wall4'>
+          <pose>15 0 4.5 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.08 15.36 9</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes1'>
+          <pose>0.22268 -4.7268 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes2'>
+          <pose>3.1727 -4.7268 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes3'>
+          <pose>5.95268 -4.7268 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes4'>
+          <pose>8.55887 -4.7268 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes5'>
+          <pose>11.326 -4.7268 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes6'>
+          <pose>0.22268 -2.37448 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes7'>
+          <pose>3.1727 -2.37448 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes8'>
+          <pose>5.95268 -2.37448 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes9'>
+          <pose>8.55887 -2.37448 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes10'>
+          <pose>11.326 -2.37448 0.68506 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='boxes11'>
+          <pose>-1.2268 4.1557 0.68506 0 0 -1.02799893</pose>
+          <geometry>
+            <box>
+              <size>1.288 1.422 1.288</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='pilar1'>
+          <pose>-7.5402 3.6151 1 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.465 0.465 2</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='pilar2'>
+          <pose>7.4575 3.6151 1 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.465 0.465 2</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='pilar3'>
+          <pose>-7.5402 -3.8857 1 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.465 0.465 2</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='pilar4'>
+          <pose>7.4575 -3.8857 1 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.465 0.465 2</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='pallet_mover1'>
+          <pose>-0.6144 -2.389 0.41838 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.363 0.44 0.719</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='pallet_mover2'>
+          <pose>-1.6004 4.8225 0.41838 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>0.363 0.244 0.719</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='stairs'>
+          <pose>13.018 3.1652 0.25 0 0 0</pose>
+          <geometry>
+            <box>
+              <size>1.299 0.6 0.5</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs1'>
+          <pose>1.4662 -0.017559 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs2'>
+          <pose>2.6483 -0.017559 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs3'>
+          <pose>5.3247 -0.017559 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs4'>
+          <pose>6.5063 -0.017559 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs5'>
+          <pose>9.0758 -0.017559 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs6'>
+          <pose>10.258 -0.017559 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs7'>
+          <pose>1.4662 2.5664 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs8'>
+          <pose>2.6483 2.5664 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs9'>
+          <pose>5.3247 2.5664 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs10'>
+          <pose>6.5063 2.5664 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs11'>
+          <pose>9.0758 2.5664 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs12'>
+          <pose>10.258 2.5664 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs13'>
+          <pose>1.4662 5.1497 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs14'>
+          <pose>2.6483 5.1497 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs15'>
+          <pose>5.3247 5.1497 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs16'>
+          <pose>6.5063 5.1497 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs17'>
+          <pose>9.0758 5.1497 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <collision name='shelfs18'>
+          <pose>10.258 5.1497 0.5 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <radius>0.029999999999999999</radius>
+              <length>1</length>
+            </cylinder>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name='aruco_1'>
+      <static>true</static>
+      <pose>-0.616306 4.70505 0.232441 3.14159 1.57079 3.14159</pose>
+      <link name='link'>
+        <visual name='visual'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>ID_1.png</albedo_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name='collision'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <pose>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name='aruco_2'>
+      <static>true</static>
+      <pose>-0.595445 -2.7964 0.25813 3.14159 1.57079 3.14159</pose>
+      <link name='link'>
+        <visual name='visual'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>ID_2.png</albedo_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name='collision'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <pose>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name='aruco_3'>
+      <static>true</static>
+      <pose>-0.109805 -2.71375 0.229339 3.14159 1.57079 3.14159</pose>
+      <link name='link'>
+        <visual name='visual'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>ID_3.png</albedo_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name='collision'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <pose>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name='aruco_4'>
+      <static>true</static>
+      <pose>-0.096782 4.74678 0.325374 3.14159 1.57079 3.14159</pose>
+      <link name='link'>
+        <visual name='visual'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <material>
+            <diffuse>1 1 1 1</diffuse>
+            <pbr>
+              <metal>
+                <albedo_map>ID_4.png</albedo_map>
+              </metal>
+            </pbr>
+          </material>
+        </visual>
+        <collision name='collision'>
+          <geometry>
+            <box>
+              <size>0.2 0.2 0.01</size>
+            </box>
+          </geometry>
+          <surface>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+            <contact/>
+          </surface>
+        </collision>
+        <pose>0 0 0 0 -0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>1</mass>
+          <inertia>
+            <ixx>1</ixx>
+            <ixy>0</ixy>
+            <ixz>0</ixz>
+            <iyy>1</iyy>
+            <iyz>0</iyz>
+            <izz>1</izz>
+          </inertia>
+        </inertial>
+        <enable_wind>false</enable_wind>
+      </link>
+      <self_collide>false</self_collide>
+    </model>
+    <model name='mini_r1'>
+      <link name='base_link'>
+        <inertial>
+          <pose>0.01374 -1e-05 0.05693 0 -0 0</pose>
+          <mass>1.36056</mass>
+          <inertia>
+            <ixx>0.0093903800000000003</ixx>
+            <ixy>2.0868200000000002e-06</ixy>
+            <ixz>-0.00084205599999999999</ixz>
+            <iyy>0.018101200000000001</iyy>
+            <iyz>3.1647799999999998e-07</iyz>
+            <izz>0.022560400000000001</izz>
+          </inertia>
+        </inertial>
+        <collision name='base_link_collision'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/base_link.STL</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode>
+                <mu>0.20000000000000001</mu>
+                <mu2>0.20000000000000001</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <collision name='base_link_fixed_joint_lump__CAM_collision_1'>
+          <pose>0.1658 0.00050302 0.078 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/CAM.STL</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode/>
+            </friction>
+          </surface>
+        </collision>
+        <collision name='base_link_fixed_joint_lump__IMU_collision_2'>
+          <pose>0.095 0 0.08 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/IMU.STL</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode/>
+            </friction>
+          </surface>
+        </collision>
+        <collision name='base_link_fixed_joint_lump__LIDAR_collision_3'>
+          <pose>0.095 0 0.12 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.040000000000000001</length>
+              <radius>0.037999999999999999</radius>
+            </cylinder>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode/>
+            </friction>
+            <bounce/>
+          </surface>
+        </collision>
+        <visual name='base_link_visual'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/base_link.STL</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.01 0.01 0.01 1</ambient>
+            <diffuse>0.01 0.01 0.01 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular>
+            <emissive>0 0 0 0</emissive>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__CAM_visual_1'>
+          <pose>0.1658 0.00050302 0.078 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/CAM.STL</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.5 0.5 0.5 1</ambient>
+            <diffuse>0.5 0.5 0.5 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular>
+            <emissive>0 0 0 0</emissive>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__IMU_visual_2'>
+          <pose>0.095 0 0.08 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/IMU.STL</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <diffuse>0.625 0.625 0.625 1</diffuse>
+            <ambient>0.625 0.625 0.625 1</ambient>
+          </material>
+        </visual>
+        <visual name='base_link_fixed_joint_lump__LIDAR_visual_3'>
+          <pose>0.095 0 0.12 0 0 0</pose>
+          <geometry>
+            <cylinder>
+              <length>0.040000000000000001</length>
+              <radius>0.037999999999999999</radius>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.05 0.05 0.05 1</ambient>
+            <diffuse>0.05 0.05 0.05 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular>
+            <emissive>0 0 0 0</emissive>
+          </material>
+        </visual>
+        <self_collide>true</self_collide>
+        <gravity>true</gravity>
+        <sensor name='camera' type='camera'>
+          <pose>0.1658 0.000503 0.078 0 -0 0</pose>
+          <topic>/r1_mini/camera</topic>
+          <update_rate>30</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <camera name='__default__'>
+            <pose>0 0 0 0 -0 0</pose>
+            <horizontal_fov>1.089</horizontal_fov>
+            <image>
+              <width>640</width>
+              <height>480</height>
+              <format>RGB_INT8</format>
+              <anti_aliasing>4</anti_aliasing>
+            </image>
+            <camera_info_topic>__default__</camera_info_topic>
+            <trigger_topic></trigger_topic>
+            <triggered>false</triggered>
+            <clip>
+              <near>0.050000000000000003</near>
+              <far>8</far>
+            </clip>
+            <save enabled='false'>
+              <path>__default__</path>
+            </save>
+            <visibility_mask>4294967295</visibility_mask>
+            <noise>
+              <type>none</type>
+              <mean>0</mean>
+              <stddev>0</stddev>
+            </noise>
+            <distortion>
+              <k1>0</k1>
+              <k2>0</k2>
+              <k3>0</k3>
+              <p1>0</p1>
+              <p2>0</p2>
+              <center>0.5 0.5</center>
+            </distortion>
+            <lens>
+              <type>stereographic</type>
+              <scale_to_hfov>true</scale_to_hfov>
+              <cutoff_angle>1.5708</cutoff_angle>
+              <env_texture_size>256</env_texture_size>
+            </lens>
+            <optical_frame_id></optical_frame_id>
+          </camera>
+        </sensor>
+        <sensor name='imu' type='imu'>
+          <pose>0.095 0 0.08 0 -0 0</pose>
+          <topic>/r1_mini/imu</topic>
+          <update_rate>100</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <imu>
+            <orientation_reference_frame>
+              <localization>CUSTOM</localization>
+              <custom_rpy>0 0 0</custom_rpy>
+              <grav_dir_x>1 0 0</grav_dir_x>
+            </orientation_reference_frame>
+            <angular_velocity>
+              <x>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.00020000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </x>
+              <y>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.00020000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </y>
+              <z>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.00020000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </z>
+            </angular_velocity>
+            <linear_acceleration>
+              <x>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.017000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </x>
+              <y>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.017000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </y>
+              <z>
+                <noise type='gaussian'>
+                  <mean>0</mean>
+                  <stddev>0.017000000000000001</stddev>
+                  <bias_mean>0</bias_mean>
+                  <bias_stddev>0</bias_stddev>
+                  <dynamic_bias_stddev>0</dynamic_bias_stddev>
+                  <dynamic_bias_correlation_time>0</dynamic_bias_correlation_time>
+                  <precision>0</precision>
+                </noise>
+              </z>
+            </linear_acceleration>
+            <enable_orientation>true</enable_orientation>
+          </imu>
+        </sensor>
+        <sensor name='lidar' type='gpu_lidar'>
+          <pose>0.095 0 0.12 0 -0 0</pose>
+          <topic>/r1_mini/lidar</topic>
+          <update_rate>10</update_rate>
+          <enable_metrics>false</enable_metrics>
+          <lidar>
+            <scan>
+              <horizontal>
+                <samples>360</samples>
+                <resolution>1</resolution>
+                <min_angle>-3.1400000000000001</min_angle>
+                <max_angle>3.1400000000000001</max_angle>
+              </horizontal>
+              <vertical>
+                <samples>1</samples>
+                <min_angle>0</min_angle>
+                <max_angle>0</max_angle>
+                <resolution>1</resolution>
+              </vertical>
+            </scan>
+            <range>
+              <min>0.12</min>
+              <max>30</max>
+              <resolution>0.11</resolution>
+            </range>
+            <noise>
+              <type>none</type>
+              <mean>0</mean>
+              <stddev>0</stddev>
+            </noise>
+            <visibility_mask>4294967295</visibility_mask>
+          </lidar>
+        </sensor>
+        <pose>0 0 0 0 -0 0</pose>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name='J_TR_LF' type='revolute'>
+        <pose>0 0 0 0 -0 0</pose>
+        <parent>base_link</parent>
+        <child>TR_LF</child>
+        <axis>
+          <xyz>0 1 0</xyz>
+          <limit>
+            <lower>-10000000000000000</lower>
+            <upper>10000000000000000</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+      </joint>
+      <link name='TR_LF'>
+        <pose>0.13 0.11371 0.0278 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>0.30043999999999998</mass>
+          <inertia>
+            <ixx>0.00051575000000000004</ixx>
+            <ixy>2.2786e-09</ixy>
+            <ixz>-1.1409e-08</ixz>
+            <iyy>0.00086728</iyy>
+            <iyz>-1.8296000000000001e-10</iyz>
+            <izz>0.00051568999999999996</izz>
+          </inertia>
+        </inertial>
+        <collision name='TR_LF_collision'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LF.STL</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode>
+                <mu>0.20000000000000001</mu>
+                <mu2>0.20000000000000001</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name='TR_LF_visual'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LF.STL</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.01 0.01 0.01 1</ambient>
+            <diffuse>0.01 0.01 0.01 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular>
+            <emissive>0 0 0 0</emissive>
+          </material>
+        </visual>
+        <self_collide>true</self_collide>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name='J_TR_LR' type='revolute'>
+        <pose>0 0 0 0 -0 0</pose>
+        <parent>base_link</parent>
+        <child>TR_LR</child>
+        <axis>
+          <xyz>0 1 0</xyz>
+          <limit>
+            <lower>-10000000000000000</lower>
+            <upper>10000000000000000</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+      </joint>
+      <link name='TR_LR'>
+        <pose>-0.13 0.11371 0.0278 0 0 0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>0.30365799999999998</mass>
+          <inertia>
+            <ixx>0.00052402999999999998</ixx>
+            <ixy>-2.2895e-09</ixy>
+            <ixz>8.5108e-09</ixz>
+            <iyy>0.00088002600000000001</iyy>
+            <iyz>-6.8877999999999995e-11</iyz>
+            <izz>0.00052397000000000001</izz>
+          </inertia>
+        </inertial>
+        <collision name='TR_LR_collision'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LR.STL</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode>
+                <mu>0.20000000000000001</mu>
+                <mu2>0.20000000000000001</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name='TR_LR_visual'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_LR.STL</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.01 0.01 0.01 1</ambient>
+            <diffuse>0.01 0.01 0.01 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular>
+            <emissive>0 0 0 0</emissive>
+          </material>
+        </visual>
+        <self_collide>true</self_collide>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name='J_TR_RF' type='revolute'>
+        <pose>0 0 0 0 -0 0</pose>
+        <parent>base_link</parent>
+        <child>TR_RF</child>
+        <axis>
+          <xyz>0 1 0</xyz>
+          <limit>
+            <lower>-10000000000000000</lower>
+            <upper>10000000000000000</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+      </joint>
+      <link name='TR_RF'>
+        <pose>0.13 -0.11371 0.0278 0 -0 -0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>0.30043999999999998</mass>
+          <inertia>
+            <ixx>0.00051575000000000004</ixx>
+            <ixy>2.2786e-09</ixy>
+            <ixz>-1.1409e-08</ixz>
+            <iyy>0.00086728</iyy>
+            <iyz>-1.8296000000000001e-10</iyz>
+            <izz>0.00051568999999999996</izz>
+          </inertia>
+        </inertial>
+        <collision name='TR_RF_collision'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RF.STL</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode>
+                <mu>0.20000000000000001</mu>
+                <mu2>0.20000000000000001</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name='TR_RF_visual'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RF.STL</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.01 0.01 0.01 1</ambient>
+            <diffuse>0.01 0.01 0.01 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular>
+            <emissive>0 0 0 0</emissive>
+          </material>
+        </visual>
+        <self_collide>true</self_collide>
+        <enable_wind>false</enable_wind>
+      </link>
+      <joint name='J_TR_RR' type='revolute'>
+        <pose>0 0 0 0 -0 0</pose>
+        <parent>base_link</parent>
+        <child>TR_RR</child>
+        <axis>
+          <xyz>0 1 0</xyz>
+          <limit>
+            <lower>-10000000000000000</lower>
+            <upper>10000000000000000</upper>
+            <effort>inf</effort>
+            <velocity>inf</velocity>
+            <stiffness>100000000</stiffness>
+            <dissipation>1</dissipation>
+          </limit>
+          <dynamics>
+            <spring_reference>0</spring_reference>
+            <spring_stiffness>0</spring_stiffness>
+            <damping>0</damping>
+            <friction>0</friction>
+          </dynamics>
+        </axis>
+      </joint>
+      <link name='TR_RR'>
+        <pose>-0.13 -0.11269 0.0278 0 -0 -0</pose>
+        <inertial>
+          <pose>0 0 0 0 -0 0</pose>
+          <mass>0.30043999999999998</mass>
+          <inertia>
+            <ixx>0.00051574699999999999</ixx>
+            <ixy>2.2853e-09</ixy>
+            <ixz>-5.4383000000000001e-09</ixz>
+            <iyy>0.00086727699999999996</iyy>
+            <iyz>4.9031e-11</iyz>
+            <izz>0.00051568700000000002</izz>
+          </inertia>
+        </inertial>
+        <collision name='TR_RR_collision'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RR.STL</uri>
+            </mesh>
+          </geometry>
+          <surface>
+            <contact>
+              <ode/>
+            </contact>
+            <friction>
+              <ode>
+                <mu>0.20000000000000001</mu>
+                <mu2>0.20000000000000001</mu2>
+              </ode>
+            </friction>
+          </surface>
+        </collision>
+        <visual name='TR_RR_visual'>
+          <pose>0 0 0 0 0 0</pose>
+          <geometry>
+            <mesh>
+              <scale>1 1 1</scale>
+              <uri>file:///home/harry/Documents/gazebo_gefier_r1-main_updated/install/mini_r1_v1_description/share/mini_r1_v1_description/meshes/TR_RR.STL</uri>
+            </mesh>
+          </geometry>
+          <material>
+            <ambient>0.01 0.01 0.01 1</ambient>
+            <diffuse>0.01 0.01 0.01 1</diffuse>
+            <specular>0.1 0.1 0.1 1</specular>
+            <emissive>0 0 0 0</emissive>
+          </material>
+        </visual>
+        <self_collide>true</self_collide>
+        <enable_wind>false</enable_wind>
+      </link>
+      <plugin name='gz::sim::systems::DiffDrive' filename='gz-sim-diff-drive-system'>
+        <odom_publisher_frequency>50</odom_publisher_frequency>
+        <left_joint>J_TR_LF</left_joint>
+        <left_joint>J_TR_LR</left_joint>
+        <right_joint>J_TR_RF</right_joint>
+        <right_joint>J_TR_RR</right_joint>
+        <wheel_separation>0.2885</wheel_separation>
+        <wheel_radius>0.065</wheel_radius>
+        <max_wheel_torque>50</max_wheel_torque>
+        <max_linear_acceleration>1.5</max_linear_acceleration>
+        <topic>cmd_vel</topic>
+        <publish_odom>true</publish_odom>
+        <publish_odom_tf>true</publish_odom_tf>
+        <publish_wheel_tf>true</publish_wheel_tf>
+        <tf_topic>/r1_mini/odom_tf</tf_topic>
+        <odom_topic>/r1_mini/odom</odom_topic>
+        <frame_id>odom</frame_id>
+        <child_frame_id>base_link</child_frame_id>
+      </plugin>
+      <plugin name='gz::sim::systems::JointStatePublisher' filename='gz-sim-joint-state-publisher-system'>
+        <update_rate>100</update_rate>
+        <topic>/r1_mini/joint_states</topic>
+        <joint_name>J_TR_LF</joint_name>
+        <joint_name>J_TR_LR</joint_name>
+        <joint_name>J_TR_RF</joint_name>
+        <joint_name>J_TR_RR</joint_name>
+      </plugin>
+      <frame name='J_CAM' attached_to='base_link'>
+        <pose>0.1658 0.000503 0.078 0 -0 0</pose>
+      </frame>
+      <frame name='CAM' attached_to='J_CAM'/>
+      <frame name='J_IMU' attached_to='base_link'>
+        <pose>0.095 0 0.08 0 -0 0</pose>
+      </frame>
+      <frame name='IMU' attached_to='J_IMU'/>
+      <frame name='J_LIDAR' attached_to='base_link'>
+        <pose>0.095 0 0.12 0 -0 0</pose>
+      </frame>
+      <frame name='LIDAR' attached_to='J_LIDAR'/>
+      <pose>0.000301 -0.000408 0.037703 0.002585 -8.5e-05 -0.004227</pose>
+      <static>false</static>
+      <self_collide>false</self_collide>
+    </model>
+  </world>
+</sdf>

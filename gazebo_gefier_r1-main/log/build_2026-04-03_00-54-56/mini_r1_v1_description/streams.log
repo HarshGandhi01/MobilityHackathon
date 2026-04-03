@@ -1,0 +1,35 @@
+[0.009s] Invoking command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_description': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/harsh/Documents/gazebo_gefier_r1-main/mini_r1_v1_description -DCMAKE_INSTALL_PREFIX=/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_description
+[0.147s] -- The C compiler identification is GNU 11.4.0
+[0.239s] -- The CXX compiler identification is GNU 11.4.0
+[0.246s] -- Detecting C compiler ABI info
+[0.314s] -- Detecting C compiler ABI info - done
+[0.319s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.320s] -- Detecting C compile features
+[0.320s] -- Detecting C compile features - done
+[0.322s] -- Detecting CXX compiler ABI info
+[0.392s] -- Detecting CXX compiler ABI info - done
+[0.397s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.397s] -- Detecting CXX compile features
+[0.397s] -- Detecting CXX compile features - done
+[0.402s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.708s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.015s] -- Configuring incomplete, errors occurred!
+[1.015s] See also "/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_description/CMakeFiles/CMakeOutput.log".
+[1.015s] [31mCMake Error at CMakeLists.txt:13 (find_package):
+[1.015s]   By not providing "Findros_gz_bridge.cmake" in CMAKE_MODULE_PATH this
+[1.015s]   project has asked CMake to find a package configuration file provided by
+[1.015s]   "ros_gz_bridge", but CMake did not find one.
+[1.015s] 
+[1.015s]   Could not find a package configuration file provided by "ros_gz_bridge"
+[1.015s]   with any of the following names:
+[1.015s] 
+[1.015s]     ros_gz_bridgeConfig.cmake
+[1.015s]     ros_gz_bridge-config.cmake
+[1.015s] 
+[1.015s]   Add the installation prefix of "ros_gz_bridge" to CMAKE_PREFIX_PATH or set
+[1.015s]   "ros_gz_bridge_DIR" to a directory containing one of the above files.  If
+[1.015s]   "ros_gz_bridge" provides a separate development package or SDK, be sure it
+[1.015s]   has been installed.
+[1.015s] 
+[1.015s] [0m
+[1.019s] Invoked command in '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_description' returned '1': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/harsh/Documents/gazebo_gefier_r1-main/mini_r1_v1_description -DCMAKE_INSTALL_PREFIX=/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_description

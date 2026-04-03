@@ -1,0 +1,90 @@
+[0.000000] (-) TimerEvent: {}
+[0.000530] (mini_r1_v1_description) JobQueued: {'identifier': 'mini_r1_v1_description', 'dependencies': OrderedDict()}
+[0.000585] (mini_r1_v1_gz) JobQueued: {'identifier': 'mini_r1_v1_gz', 'dependencies': OrderedDict()}
+[0.000667] (mini_r1_v1_description) JobStarted: {'identifier': 'mini_r1_v1_description'}
+[0.006142] (mini_r1_v1_gz) JobStarted: {'identifier': 'mini_r1_v1_gz'}
+[0.008410] (mini_r1_v1_description) JobProgress: {'identifier': 'mini_r1_v1_description', 'progress': 'cmake'}
+[0.008803] (mini_r1_v1_description) Command: {'cmd': ['/usr/bin/cmake', '/home/harsh/Documents/gazebo_gefier_r1-main/mini_r1_v1_description', '-DCMAKE_INSTALL_PREFIX=/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_description'], 'cwd': '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/harsh/PX4-Autopilot/Tools/simulation/gz/models'), ('LANGUAGE', 'en_IN:en'), ('USER', 'harsh'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/harsh'), ('OLDPWD', '/home/harsh/Documents'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2260'), ('SYSTEMD_EXEC_PID', '2802'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6944'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'harsh'), ('JOURNAL_STREAM', '8:25079'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'harsh'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/home/harsh/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PX4_SITL_WORLD', '/home/harsh/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/worlds/white_world.world'), ('WINDOWPATH', '2'), ('PATH', '/home/harsh/miniconda3/bin:/opt/ros/humble/bin:/home/harsh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/harsh/librealsense/build/Release'), ('SESSION_MANAGER', 'local/harsh:@/tmp/.ICE-unix/2544,unix/harsh:/tmp/.ICE-unix/2544'), ('INVOCATION_ID', '04ca8ce8cabb4f6aba7eb69c64797311'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:25ae0df2-66d7-4360-b7d1-27b19e91cb23'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_description'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.012272] (mini_r1_v1_gz) JobProgress: {'identifier': 'mini_r1_v1_gz', 'progress': 'cmake'}
+[0.013285] (mini_r1_v1_gz) Command: {'cmd': ['/usr/bin/cmake', '/home/harsh/Documents/gazebo_gefier_r1-main/mini_r1_v1_gz', '-DCMAKE_INSTALL_PREFIX=/home/harsh/Documents/gazebo_gefier_r1-main/install/mini_r1_v1_gz'], 'cwd': '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('GZ_SIM_RESOURCE_PATH', '/home/harsh/PX4-Autopilot/Tools/simulation/gz/models'), ('LANGUAGE', 'en_IN:en'), ('USER', 'harsh'), ('XDG_SESSION_TYPE', 'x11'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/harsh'), ('OLDPWD', '/home/harsh/Documents'), ('DESKTOP_SESSION', 'ubuntu-xorg'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('MANAGERPID', '2260'), ('SYSTEMD_EXEC_PID', '2802'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator21a9d5db22c73a993ff0b42f64b396873'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '6944'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'harsh'), ('JOURNAL_STREAM', '8:25079'), ('_', '/usr/bin/colcon'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'harsh'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', ':/home/harsh/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/models'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('PX4_SITL_WORLD', '/home/harsh/PX4-Autopilot/Tools/simulation/gazebo-classic/sitl_gazebo-classic/worlds/white_world.world'), ('WINDOWPATH', '2'), ('PATH', '/home/harsh/miniconda3/bin:/opt/ros/humble/bin:/home/harsh/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/harsh/librealsense/build/Release'), ('SESSION_MANAGER', 'local/harsh:@/tmp/.ICE-unix/2544,unix/harsh:/tmp/.ICE-unix/2544'), ('INVOCATION_ID', '04ca8ce8cabb4f6aba7eb69c64797311'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('IBUS_DISABLE_SNOOPER', '1'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu-xorg'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('SHELL', '/bin/bash'), ('TERMINATOR_UUID', 'urn:uuid:25ae0df2-66d7-4360-b7d1-27b19e91cb23'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu-xorg'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz'), ('TURTLEBOT3_MODEL', 'burger'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/opt/ros/humble')]), 'shell': False}
+[0.099654] (-) TimerEvent: {}
+[0.146596] (mini_r1_v1_gz) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.147160] (mini_r1_v1_description) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199791] (-) TimerEvent: {}
+[0.237515] (mini_r1_v1_gz) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.239259] (mini_r1_v1_description) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.246501] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.246718] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299930] (-) TimerEvent: {}
+[0.312181] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.314863] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.317363] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.318325] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.319000] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.320077] (mini_r1_v1_description) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.320256] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.320537] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.322208] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.322707] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.391600] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.392379] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.396549] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.396829] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.397137] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.397410] (mini_r1_v1_description) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.397634] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.397943] (mini_r1_v1_description) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.399993] (-) TimerEvent: {}
+[0.402472] (mini_r1_v1_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.402627] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.500143] (-) TimerEvent: {}
+[0.600538] (-) TimerEvent: {}
+[0.700991] (-) TimerEvent: {}
+[0.701420] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.708871] (mini_r1_v1_description) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.801103] (-) TimerEvent: {}
+[0.901829] (-) TimerEvent: {}
+[1.002293] (-) TimerEvent: {}
+[1.014128] (mini_r1_v1_gz) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:10 (find_package):\n'}
+[1.014447] (mini_r1_v1_gz) StderrLine: {'line': b'  By not providing "Findros_gz_sim.cmake" in CMAKE_MODULE_PATH this project\n'}
+[1.014559] (mini_r1_v1_gz) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[1.014672] (mini_r1_v1_gz) StderrLine: {'line': b'  "ros_gz_sim", but CMake did not find one.\n'}
+[1.014759] (mini_r1_v1_gz) StderrLine: {'line': b'\n'}
+[1.014808] (mini_r1_v1_gz) StderrLine: {'line': b'  Could not find a package configuration file provided by "ros_gz_sim" with\n'}
+[1.014862] (mini_r1_v1_gz) StderrLine: {'line': b'  any of the following names:\n'}
+[1.014903] (mini_r1_v1_gz) StderrLine: {'line': b'\n'}
+[1.014941] (mini_r1_v1_gz) StderrLine: {'line': b'    ros_gz_simConfig.cmake\n'}
+[1.014977] (mini_r1_v1_gz) StderrLine: {'line': b'    ros_gz_sim-config.cmake\n'}
+[1.015024] (mini_r1_v1_gz) StderrLine: {'line': b'\n'}
+[1.015079] (mini_r1_v1_gz) StderrLine: {'line': b'  Add the installation prefix of "ros_gz_sim" to CMAKE_PREFIX_PATH or set\n'}
+[1.015121] (mini_r1_v1_gz) StderrLine: {'line': b'  "ros_gz_sim_DIR" to a directory containing one of the above files.  If\n'}
+[1.015161] (mini_r1_v1_gz) StderrLine: {'line': b'  "ros_gz_sim" provides a separate development package or SDK, be sure it has\n'}
+[1.015200] (mini_r1_v1_gz) StderrLine: {'line': b'  been installed.\n'}
+[1.015236] (mini_r1_v1_gz) StderrLine: {'line': b'\n'}
+[1.015272] (mini_r1_v1_gz) StderrLine: {'line': b'\x1b[0m\n'}
+[1.015306] (mini_r1_v1_description) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.015361] (mini_r1_v1_description) StdoutLine: {'line': b'See also "/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_description/CMakeFiles/CMakeOutput.log".\n'}
+[1.015402] (mini_r1_v1_description) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:13 (find_package):\n'}
+[1.015454] (mini_r1_v1_description) StderrLine: {'line': b'  By not providing "Findros_gz_bridge.cmake" in CMAKE_MODULE_PATH this\n'}
+[1.015495] (mini_r1_v1_description) StderrLine: {'line': b'  project has asked CMake to find a package configuration file provided by\n'}
+[1.015533] (mini_r1_v1_description) StderrLine: {'line': b'  "ros_gz_bridge", but CMake did not find one.\n'}
+[1.015570] (mini_r1_v1_description) StderrLine: {'line': b'\n'}
+[1.015604] (mini_r1_v1_description) StderrLine: {'line': b'  Could not find a package configuration file provided by "ros_gz_bridge"\n'}
+[1.015642] (mini_r1_v1_description) StderrLine: {'line': b'  with any of the following names:\n'}
+[1.015677] (mini_r1_v1_description) StderrLine: {'line': b'\n'}
+[1.015712] (mini_r1_v1_description) StderrLine: {'line': b'    ros_gz_bridgeConfig.cmake\n'}
+[1.015747] (mini_r1_v1_description) StderrLine: {'line': b'    ros_gz_bridge-config.cmake\n'}
+[1.015782] (mini_r1_v1_description) StderrLine: {'line': b'\n'}
+[1.015825] (mini_r1_v1_description) StderrLine: {'line': b'  Add the installation prefix of "ros_gz_bridge" to CMAKE_PREFIX_PATH or set\n'}
+[1.015860] (mini_r1_v1_description) StderrLine: {'line': b'  "ros_gz_bridge_DIR" to a directory containing one of the above files.  If\n'}
+[1.015896] (mini_r1_v1_description) StderrLine: {'line': b'  "ros_gz_bridge" provides a separate development package or SDK, be sure it\n'}
+[1.015932] (mini_r1_v1_description) StderrLine: {'line': b'  has been installed.\n'}
+[1.015965] (mini_r1_v1_description) StderrLine: {'line': b'\n'}
+[1.015999] (mini_r1_v1_description) StderrLine: {'line': b'\x1b[0m\n'}
+[1.016052] (mini_r1_v1_gz) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.016099] (mini_r1_v1_gz) StdoutLine: {'line': b'See also "/home/harsh/Documents/gazebo_gefier_r1-main/build/mini_r1_v1_gz/CMakeFiles/CMakeOutput.log".\n'}
+[1.019526] (mini_r1_v1_description) CommandEnded: {'returncode': 1}
+[1.021259] (mini_r1_v1_gz) CommandEnded: {'returncode': 1}
+[1.043659] (mini_r1_v1_gz) JobEnded: {'identifier': 'mini_r1_v1_gz', 'rc': 1}
+[1.044350] (mini_r1_v1_description) JobEnded: {'identifier': 'mini_r1_v1_description', 'rc': 'SIGINT'}
+[1.054909] (-) EventReactorShutdown: {}
