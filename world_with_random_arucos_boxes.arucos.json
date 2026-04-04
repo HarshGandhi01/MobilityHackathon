@@ -1,0 +1,98 @@
+[
+  {
+    "model_name": "generated_aruco_1_ID_1",
+    "png": "/home/aditi/Downloads/MaheMobility/World/Pictures/ID_1.png",
+    "pose": [
+      0.954276,
+      14.355994,
+      0.493091,
+      0.0,
+      -1.570796,
+      -0.0
+    ],
+    "shelf": "shelf_big_movai_1_1_2_1_1_2_1_1",
+    "local_x": -8.830943,
+    "local_y": 0.627073,
+    "local_z": 0.493091,
+    "box_plane_x": -8.829443,
+    "box_face": "-X side",
+    "box_rect_yz": [
+      0.284531,
+      0.932057,
+      0.26757,
+      0.881269
+    ]
+  },
+  {
+    "model_name": "generated_aruco_2_ID_4",
+    "png": "/home/aditi/Downloads/MaheMobility/World/Pictures/ID_4.png",
+    "pose": [
+      27.560231,
+      0.46404,
+      0.57535,
+      0.0,
+      -1.570796,
+      -0.0
+    ],
+    "shelf": "shelf_big_movai_1_1_2_1",
+    "local_x": -8.830943,
+    "local_y": 0.549904,
+    "local_z": 0.57535,
+    "box_plane_x": -8.829443,
+    "box_face": "-X side",
+    "box_rect_yz": [
+      0.284531,
+      0.932057,
+      0.26757,
+      0.881269
+    ]
+  },
+  {
+    "model_name": "generated_aruco_3_ID_2",
+    "png": "/home/aditi/Downloads/MaheMobility/World/Pictures/ID_2.png",
+    "pose": [
+      27.436559,
+      -13.046551,
+      0.599874,
+      0.0,
+      -1.570796,
+      -0.0
+    ],
+    "shelf": "shelf_big_movai_1_1_1",
+    "local_x": -8.830943,
+    "local_y": -0.608005,
+    "local_z": 0.599874,
+    "box_plane_x": -8.829443,
+    "box_face": "-X side",
+    "box_rect_yz": [
+      -0.944478,
+      -0.296952,
+      0.255502,
+      0.869201
+    ]
+  },
+  {
+    "model_name": "generated_aruco_4_ID_3",
+    "png": "/home/aditi/Downloads/MaheMobility/World/Pictures/ID_3.png",
+    "pose": [
+      4.840159,
+      -32.799559,
+      0.524497,
+      0.0,
+      1.570796,
+      -0.0
+    ],
+    "shelf": "shelf_big_movai_0_1_1_3",
+    "local_x": 8.772582,
+    "local_y": -0.647105,
+    "local_z": 0.524497,
+    "box_plane_x": 8.771082,
+    "box_face": "+X side",
+    "box_rect_yz": [
+      -0.980195,
+      -0.332669,
+      0.266206,
+      0.879905
+    ]
+  }
+]

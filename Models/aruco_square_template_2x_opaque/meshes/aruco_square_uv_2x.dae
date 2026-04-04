@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <contributor><authoring_tool>OpenAI ChatGPT</authoring_tool></contributor>
+    <created>2026-04-04T00:00:00Z</created>
+    <modified>2026-04-04T00:00:00Z</modified>
+    <unit name="meter" meter="1"/>
+    <up_axis>Z_UP</up_axis>
+  </asset>
+
+  <library_effects>
+    <effect id="Mat-effect">
+      <profile_COMMON>
+        <technique sid="common">
+          <lambert>
+            <diffuse><color>1 1 1 1</color></diffuse>
+            <transparent opaque="A_ONE"><color>1 1 1 1</color></transparent>
+            <transparency><float>1</float></transparency>
+          </lambert>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+
+  <library_materials>
+    <material id="Mat-material" name="Mat">
+      <instance_effect url="#Mat-effect"/>
+    </material>
+  </library_materials>
+
+  <library_geometries>
+    <geometry id="aruco_square_geo" name="aruco_square_geo">
+      <mesh>
+        <source id="aruco_square_geo-positions">
+          <float_array id="aruco_square_geo-positions-array" count="12">
+            -0.2 -0.2 0
+             0.2 -0.2 0
+             0.2  0.2 0
+            -0.2  0.2 0
+          </float_array>
+          <technique_common>
+            <accessor source="#aruco_square_geo-positions-array" count="4" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+
+        <source id="aruco_square_geo-normals">
+          <float_array id="aruco_square_geo-normals-array" count="3">0 0 1</float_array>
+          <technique_common>
+            <accessor source="#aruco_square_geo-normals-array" count="1" stride="3">
+              <param name="X" type="float"/>
+              <param name="Y" type="float"/>
+              <param name="Z" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+
+        <source id="aruco_square_geo-map-0">
+          <float_array id="aruco_square_geo-map-0-array" count="8">
+            0 1
+            1 1
+            1 0
+            0 0
+          </float_array>
+          <technique_common>
+            <accessor source="#aruco_square_geo-map-0-array" count="4" stride="2">
+              <param name="S" type="float"/>
+              <param name="T" type="float"/>
+            </accessor>
+          </technique_common>
+        </source>
+
+        <vertices id="aruco_square_geo-vertices">
+          <input semantic="POSITION" source="#aruco_square_geo-positions"/>
+        </vertices>
+
+        <triangles material="Mat-material" count="2">
+          <input semantic="VERTEX" source="#aruco_square_geo-vertices" offset="0"/>
+          <input semantic="NORMAL" source="#aruco_square_geo-normals" offset="1"/>
+          <input semantic="TEXCOORD" source="#aruco_square_geo-map-0" offset="2" set="0"/>
+          <p>
+            0 0 0  1 0 1  2 0 2
+            0 0 0  2 0 2  3 0 3
+          </p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="aruco_square_node" name="aruco_square_node">
+        <instance_geometry url="#aruco_square_geo">
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="Mat-material" target="#Mat-material"/>
+            </technique_common>
+          </bind_material>
+        </instance_geometry>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+
+  <scene>
+    <instance_visual_scene url="#Scene"/>
+  </scene>
+</COLLADA>
