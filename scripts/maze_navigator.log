@@ -1,0 +1,24 @@
+[19:05:55] [INFO] ====================================================
+[19:05:55] [INFO] DFS Frontier MazeNavigator started
+[19:05:55] [INFO] ====================================================
+[19:05:55] [INFO] JUNCTION: recorded (0, 0) exits=['L', 'F']
+[19:05:55] [INFO] JUNCTION: marked exit F explored at (0, 0)
+[19:05:55] [INFO] STATE: STARTING → FORWARD  (DFS: front)
+[19:05:55] [INFO] STATE: FORWARD → TURN_LEFT_COMMITTED  (blind left corner)
+[19:05:58] [INFO] STATE: TURN_LEFT_COMMITTED → FORWARD_COMMITTED  (turn done)
+[19:06:00] [INFO] STATE: FORWARD_COMMITTED → FORWARD  (forward commit done)
+[19:06:00] [INFO] STATE: FORWARD → UTURN  (dead end F=0.45 L=0.49 R=0.53)
+[19:06:06] [INFO] STATE: UTURN → FORWARD_COMMITTED  (u-turn done)
+[19:06:07] [INFO] STATE: FORWARD_COMMITTED → FORWARD  (wall ahead during commit)
+[19:06:07] [INFO] STATE: FORWARD → TURN_RIGHT_COMMITTED  (blind right corner)
+[19:06:10] [INFO] STATE: TURN_RIGHT_COMMITTED → FORWARD_COMMITTED  (turn done)
+[19:06:12] [INFO] STATE: FORWARD_COMMITTED → FORWARD  (forward commit done)
+[19:06:12] [INFO] STATE: FORWARD → TURN_RIGHT_COMMITTED  (blind right corner)
+[19:06:15] [INFO] STATE: TURN_RIGHT_COMMITTED → FORWARD_COMMITTED  (turn done)
+[19:06:17] [INFO] STATE: FORWARD_COMMITTED → FORWARD  (forward commit done)
+[19:06:17] [INFO] JUNCTION: added exit R to (0, 0)
+[19:06:17] [INFO] JUNCTION: marked exit L explored at (0, 0)
+[19:06:17] [INFO] STATE: FORWARD → TURN_LEFT_COMMITTED  (DFS: left)
+[19:06:20] [INFO] STATE: TURN_LEFT_COMMITTED → FORWARD_COMMITTED  (turn done)
+[19:06:20] [INFO] STATE: FORWARD_COMMITTED → FORWARD  (wall ahead during commit)
+[19:06:20] [INFO] STATE: FORWARD → UTURN  (dead end F=0.37 L=0.42 R=1.64)
